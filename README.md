@@ -4,6 +4,8 @@
 [![Tools](https://img.shields.io/badge/tools-15%2C552-brightgreen)](https://qianjige.app.workbuddy.host/)
 [![Website](https://img.shields.io/badge/website-qianjige.app.workbuddy.host-orange)](https://qianjige.app.workbuddy.host/)
 
+[![Indexed on TensorBlock MCP Index](https://mcp-index.tensorblock.co/v1/servers/github-chenwengui23-wanjige-mcp-19dd8d46/badge.svg)](https://www.tensorblock.co/mcp/servers/github-chenwengui23-wanjige-mcp-19dd8d46)
+
 **一个 MCP，一万种本事。** 中文 AI 工具市场 —— 一次接入获得 **15,552 个可真实调用**的工具：天气路线 POI、A股港股美股行情、930 组货币汇率、arXiv/世界银行学术与宏观数据、PDF/Word/Excel 解析、TTS 配音、AI 生图生视频、个税房贷等确定性计算。
 
 > 所有工具在服务端**真实执行**（无占位假工具），结果标注数据来源可复核。按次扣积分，**调用失败不扣**。
